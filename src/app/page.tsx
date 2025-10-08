@@ -364,7 +364,8 @@ export default function LoveLetter() {
             </div>
             <div className="flex-1 pt-1 sm:pt-2">
               <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-slate-700 leading-relaxed font-light"
-                 style={{ fontFamily: 'ui-serif, Georgia, serif', fontStyle: 'italic' }}>y Beloved, Rissa.
+                 style={{ fontFamily: 'ui-serif, Georgia, serif', fontStyle: 'italic' }}>
+                {"y Beloved, Rissa."}
               </p>
             </div>
           </div>
@@ -377,26 +378,26 @@ export default function LoveLetter() {
             <div className="pl-4 sm:pl-6 space-y-4 sm:space-y-5">
               <p className="text-sm sm:text-base md:text-lg lg:text-xl font-light leading-relaxed" 
                  style={{ fontFamily: 'ui-serif, Georgia, serif', lineHeight: '1.75' }}>
-                As I sit here writing this letter, well, coding this letter, I can't help but smile.
-                It's been 4 months since I've first laid eye's on you, and every day since has been a wonderful adventure.
-                We've shared laughs, stories, and countless memories we've made together with each other and with our friends I'll carry all throughout my life.
-                We've had our ups and downs rin, but through it all, it just showed how much you mean to me.
+                {"As I sit here writing this letter, well, coding this letter, I can't help but smile."}
+                {"It's been 4 months since I've first laid eye's on you, and every day since has been a wonderful adventure."}
+                {"We've shared laughs, stories, and countless memories we've made together with each other and with our friends I'll carry all throughout my life."}
+                {"We've had our ups and downs rin, but through it all, it just showed how much you mean to me."}
               </p>
               
               <p className="text-sm sm:text-base md:text-lg lg:text-xl font-light leading-relaxed" 
                  style={{ fontFamily: 'ui-serif, Georgia, serif', lineHeight: '1.75' }}>
-                Your smile brightens even my darkest days. Your laughter, the most beautiful melody 
-                I've ever heard. In your eyes, I see a future filled with endless possibilities and 
+                {"Your smile brightens even my darkest days. Your laughter, the most beautiful melody "}
+                {"I've ever heard. In your eyes, I see a future filled with endless possibilities and "}
                 boundless love.
               </p>
               
               <p className="text-sm sm:text-base md:text-lg lg:text-xl font-light leading-relaxed" 
                  style={{ fontFamily: 'ui-serif, Georgia, serif', lineHeight: '1.75' }}>
-                I will love you until Valhalla.<br/><br/>I will support your dreams, and
-                stand by your side through all of life's adventures. You are my today, my tomorrow, 
+                {"I will love you until Valhalla."}<br/><br/>{"I will support your dreams, and"}
+                {"stand by your side through all of life's adventures. You are my today, my tomorrow, "}
                 and my always.
 
-                I will choose you, and love you, in every lifetime, in every universe.
+                {"I will choose you, and love you, in every lifetime, in every universe."}
               </p>
             </div>
           </div>
