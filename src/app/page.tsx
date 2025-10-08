@@ -379,7 +379,7 @@ export default function LoveLetter() {
               <p className="text-sm sm:text-base md:text-lg lg:text-xl font-light leading-relaxed" 
                  style={{ fontFamily: 'ui-serif, Georgia, serif', lineHeight: '1.75' }}>
                 {"As I sit here writing this letter, well, coding this letter, I can't help but smile."}
-                {"It's been 4 months since I've first laid eye's on you, and every day since has been a wonderful adventure."}
+                {"It's been 4 months since I've first laid eyes on you, and every day since has been a wonderful adventure."}
                 {"We've shared laughs, stories, and countless memories we've made together with each other and with our friends I'll carry all throughout my life."}
                 {"We've had our ups and downs rin, but through it all, it just showed how much you mean to me."}
               </p>
@@ -406,8 +406,8 @@ export default function LoveLetter() {
           <div className="bg-gradient-to-br from-slate-50/50 to-purple-50/30 border border-slate-200/50 p-4 sm:p-6 md:p-7 lg:p-8 my-5 sm:my-6 md:my-7 lg:my-8 relative backdrop-blur-sm"
                style={{ boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.05)' }}>
             {/* Minimal quote marks */}
-            <div className="absolute top-1 sm:top-2 left-2 sm:left-3 text-purple-300/60 text-xl sm:text-2xl md:text-3xl font-light leading-none">"</div>
-            <div className="absolute bottom-0 right-2 sm:right-3 text-purple-300/60 text-xl sm:text-2xl md:text-3xl font-light leading-none">"</div>
+            <div className="absolute top-1 sm:top-2 left-2 sm:left-3 text-purple-300/60 text-xl sm:text-2xl md:text-3xl font-light leading-none">&ldquo;</div>
+            <div className="absolute bottom-0 right-2 sm:right-3 text-purple-300/60 text-xl sm:text-2xl md:text-3xl font-light leading-none">&rdquo;</div>
             
             <div className="px-3 sm:px-4">
               <blockquote className="italic text-slate-600 text-sm sm:text-base md:text-lg lg:text-xl text-center font-light leading-relaxed"
